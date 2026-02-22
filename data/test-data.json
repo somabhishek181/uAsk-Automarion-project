@@ -1,0 +1,15 @@
+{
+  "english": {
+    "emirates_id": {
+      "prompt": "How can I renew my Emirates ID?",
+      "expected_keywords": ["renew", "emirates", "id", "application"]
+    }
+  },
+  "arabic": {
+    "emirates_id": {
+      "prompt": "كيف أجدد بطاقة الهوية الإماراتية؟",
+      "expected_keywords": ["تجديد", "الهوية"]
+    }
+  }
+}
+
